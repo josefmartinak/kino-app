@@ -92,7 +92,7 @@
     "title": "Milovaný",
     "language": "Originál + titulky",
     "description": "",
-    "image": "",
+    "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2025/E26017-001-muxoBu-A5Cgax.jpg",
     "program_url": "https://www.kinofrenstat.cz/program/401455-milovany"
   },
   {
@@ -140,7 +140,7 @@
     "title": "Uvidíš všechno",
     "language": "Originál + titulky",
     "description": "",
-    "image": "",
+    "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2026/E26022-001-NfEAHy-H69YaS.jpg",
     "program_url": "https://www.kinofrenstat.cz/program/402161-uvidis-vsechno"
   },
   {
@@ -270,6 +270,14 @@
     "description": "",
     "image": "",
     "program_url": "https://www.kinofrenstat.cz/program/403308-jumanji-velky-utek"
+  },
+  {
+    "datetime": "2026-12-27 17:30",
+    "title": "35 mm slávy",
+    "language": "CZ dabing",
+    "description": "",
+    "image": "data/1756/titles/2dc21d0a-fe82-4fe7-851e-e27c7e67bdbd.jpg",
+    "program_url": "https://www.kinofrenstat.cz/program/410971-35-mm-slavy"
   },
   {
     "datetime": "2026-12-28 15:00",
