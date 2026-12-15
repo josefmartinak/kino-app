@@ -268,7 +268,15 @@
     "title": "Beckham",
     "language": "Originál",
     "description": "",
-    "image": "",
+    "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2022/XXX27009-001-xJQcub-GGJyBN.jpg",
     "program_url": "https://www.kinofrenstat.cz/program/403957-beckham"
+  },
+  {
+    "datetime": "2027-04-14 19:30",
+    "title": "Vražda krále Gonzaga",
+    "language": "Originál",
+    "description": "",
+    "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2017/XXX17082-001-E0Tmvk-gmSL4E.jpg",
+    "program_url": "https://www.kinofrenstat.cz/program/411431-vrazda-krale-gonzaga"
   }
 ]
