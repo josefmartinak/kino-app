@@ -1,13 +1,5 @@
 [
   {
-    "datetime": "2026-12-21 17:30",
-    "title": "Avengers: Doomsday ",
-    "language": "Originál + titulky",
-    "description": "",
-    "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2026/F26052-001-bEVvJL-KzEFmI.jpg",
-    "program_url": "https://www.kinofrenstat.cz/program/402627-avengers-doomsday"
-  },
-  {
     "datetime": "2026-12-22 17:30",
     "title": "Ebenezer: Vánoční koleda",
     "language": "Originál + titulky",
@@ -248,6 +240,14 @@
     "program_url": "https://www.kinofrenstat.cz/program/411430-zeny-v-lihu"
   },
   {
+    "datetime": "2027-01-09 20:00",
+    "title": "Avengers: Doomsday ",
+    "language": "Originál + titulky",
+    "description": "",
+    "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2026/F26052-001-bEVvJL-KzEFmI.jpg",
+    "program_url": "https://www.kinofrenstat.cz/program/402627-avengers-doomsday"
+  },
+  {
     "datetime": "2027-01-10 10:00",
     "title": "Santova kouzelná dílna",
     "language": "CZ dabing",
@@ -266,7 +266,7 @@
   {
     "datetime": "2027-01-10 19:00",
     "title": "Vyvolený",
-    "language": "Originál + titulky",
+    "language": "Originál",
     "description": "",
     "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2026/R26007-001-ImnUo1-M41Uy6.png",
     "program_url": "https://www.kinofrenstat.cz/program/403309-vyvoleny"
@@ -304,6 +304,14 @@
     "program_url": "https://www.kinofrenstat.cz/program/403430-lajna-konecne-film"
   },
   {
+    "datetime": "2027-01-15 20:00",
+    "title": "Avengers: Doomsday",
+    "language": "CZ dabing",
+    "description": "",
+    "image": "",
+    "program_url": "https://www.kinofrenstat.cz/program/403065-avengers-doomsday"
+  },
+  {
     "datetime": "2027-01-16 15:00",
     "title": "Nezkrotné princezny",
     "language": "CZ dabing",
@@ -318,6 +326,14 @@
     "description": "",
     "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2026/E26023-001-b8dr9g-xy1Nrz.jpg",
     "program_url": "https://www.kinofrenstat.cz/program/411120-posledni-kapsar-v-new-yorku"
+  },
+  {
+    "datetime": "2027-01-16 20:00",
+    "title": "Duna: Část třetí",
+    "language": "Originál + titulky",
+    "description": "Duna: Část třetí se odehrává téměř dvě desetiletí poté, co se Paul Atreides ujal vlády nad Impériem. Nyní jako nelítostný císař čelí důsledkům své vlády – do jeho života se vracejí staří spojenci, objevují se nové hrozby a nebezpečí zrady číhá na každém kroku. Pronásledovaný vidinami blížícího se pádu Impéria a návratem své dávno ztracené lásky, se Paul ocitá uprostřed rozsáhlého spiknutí, jehož tajemství je neodmyslitelně spojeno s Chani. Zatímco sílí náznaky povstání a nepřátelé se neúprosně přibližují, musí Paul čelit skutečné ceně moci a rozhodnout o osudu těch, na kterých mu záleží nejvíce.",
+    "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2026/FRE26019-001-TTwtXN-LAaN38.jpg",
+    "program_url": "https://www.kinofrenstat.cz/program/402315-duna-cast-treti"
   },
   {
     "datetime": "2027-01-17 10:00",
