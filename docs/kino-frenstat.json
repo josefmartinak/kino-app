@@ -1,21 +1,5 @@
 [
   {
-    "datetime": "2026-12-27 15:00",
-    "title": "Jumanji: Velký útěk ",
-    "language": "CZ dabing",
-    "description": "",
-    "image": "",
-    "program_url": "https://www.kinofrenstat.cz/program/403308-jumanji-velky-utek"
-  },
-  {
-    "datetime": "2026-12-27 17:30",
-    "title": "35 mm slávy",
-    "language": "CZ dabing",
-    "description": "",
-    "image": "data/1756/titles/2dc21d0a-fe82-4fe7-851e-e27c7e67bdbd.jpg",
-    "program_url": "https://www.kinofrenstat.cz/program/410971-35-mm-slavy"
-  },
-  {
     "datetime": "2026-12-28 15:00",
     "title": "Angry Birds ve filmu 3",
     "language": "Originál",
@@ -326,6 +310,14 @@
     "description": "Seznamte se s Yuglym – nejškaredějším psem na světě. A možná také tím nejroztomilejším. Zatímco ostatní vidí jen jeho neobvyklý vzhled, Yugly sní     o velkém vítězství. Chce se zúčastnit prestižní soutěže Best in Dog Show a dokázat, že i ten největší outsider může překvapit.\n\nNa cestě za svým snem ho čeká spousta překážek. Yugly už zažil odmítnutí, opuštění i pořádnou dávku smůly. Ale nevzdává se. Nehodlá přijmout, že by     o jeho osudu měl rozhodovat vzhled, a odhodlaně bojuje o svou šanci zazářit. Protože možná právě ti, od kterých nikdo nic nečeká, dokážou nejvíc překvapit.\n\nA zatímco se snaží dokázat, že na velké finále patří, v duchu doufá ještě v něco mnohem důležitějšího. Najít místo, kam bude patřit. A rodinu, která ho bude milovat přesně takového, jaký je.\n\nZa dobrodružstvím Pejska Fešáka stojí belgické animační nWave Studios, které už více než 30 let tvoří animované filmy pro malé i velké diváky po celém světě. Podepsané je například pod animovanými hity Sammyho dobrodružství, Psí veličenstvo, Maxinožka 2, Ušák Chicky a Zlokřeček nebo Nerozlučná dvojka. Jejich příběhy oplývají nápaditými 3D světy, humorem a laskavostí, které dokáží pobavit děti i dospělé.\n",
     "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2026/D26013-001-CBWv8f-XHEKEE.jpg",
     "program_url": "https://www.kinofrenstat.cz/program/401332-pejsek-fesak"
+  },
+  {
+    "datetime": "2027-01-24 19:00",
+    "title": "Robert Richardson: Bílý ďábel ",
+    "language": "Originál",
+    "description": "",
+    "image": "https://katalogy.atisnet.cz/upload/dxatis/poster/filmy/2026/F26041-001-wXaWYo-sDRpFs.jpg",
+    "program_url": "https://www.kinofrenstat.cz/program/411121-robert-richardson-bily-dabel"
   },
   {
     "datetime": "2027-01-29 14:00",
